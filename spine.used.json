@@ -1,0 +1,97 @@
+{
+ "prospect": {
+  "handle": "yanisbkl__",
+  "name": "Yanis BKL",
+  "followers": 14500,
+  "bio": "+10M€ de CA avec mes propres marques depuis 2020\n+100 élèves à +1k€/jour\n📩 « ECOM » pour que je t’accompagne",
+  "link_in_bio": null,
+  "offer_name": "[CONFIRM]",
+  "niche": "e-commerce",
+  "proof_points": [
+   "+10M€ de CA depuis 2020",
+   "+100 élèves à +1k€/jour"
+  ],
+  "audience_pain": [],
+  "followers_exact": false
+ },
+ "leak": {
+  "type": "no_page_dm_only",
+  "label": "Tunnel DM uniquement — aucune page, aucune application",
+  "evidence": "lien en bio: AUCUN · type: none",
+  "cost": "Impossible de dépasser les heures passées dans la messagerie. Pas de qualification, pas de show rate, pas de second mécanisme au-delà du profil. Probablement aucune publicité payante derrière."
+ },
+ "mechanism": "webinar",
+ "spine": {
+  "hero_headline": "Comment mes élèves atteignent 1 000 € de profit par jour en e-commerce — le système exact que j'applique sur mes propres marques depuis 2020",
+  "sales_headline": "Le même système que sur mes marques, appliqué à la tienne — jusqu'au palier où la pub se paie toute seule",
+  "pillars": [
+   {
+    "title": "Le produit qui porte une marque",
+    "promise": "Neuf boutiques sur dix meurent avant leur première vente rentable : elles vendent un produit, pas une marque.",
+    "detail": "La grille que j'applique avant de dépenser un seul euro en publicité : une demande qui existe déjà, une marge qui encaisse un coût d'acquisition réel, et un angle que personne n'occupe dans le marché. On passe les trois filtres un par un, avec des exemples pris sur mes propres marques."
+   },
+   {
+    "title": "L'offre qui encaisse le coût d'acquisition",
+    "promise": "Ce n'est pas ta publicité qui coûte trop cher, c'est ton panier moyen qui est trop bas.",
+    "detail": "Comment construire une offre — bundles, montées en gamme, garantie, livraison — qui fait tenir une acquisition payante sans sacrifier la marge. C'est précisément ce qui sépare un compte qui passe un palier d'un compte qui plafonne et s'arrête."
+   },
+   {
+    "title": "La traction payante, palier par palier",
+    "promise": "Le scale ne se décide pas, il se mérite : un palier, une preuve, puis le suivant.",
+    "detail": "La structure de compte publicitaire que j'utilise pour monter le budget sans casser la rentabilité : ce qu'on teste, dans quel ordre, ce qu'on coupe, et le seul indicateur qui autorise à passer au palier au-dessus. Avec l'erreur que font 90 % des débutants au moment de scaler."
+   }
+  ],
+  "offer": {
+   "name": "[CONFIRM]",
+   "outcome": "Tu sors avec une marque qui encaisse son coût d'acquisition, un compte publicitaire structuré par paliers, et la capacité de refaire l'opération sur un deuxième produit sans moi.",
+   "inclusions": [
+    "Accompagnement sur 90 jours, du choix du produit au premier palier de budget tenu",
+    "Un point hebdomadaire en groupe : on regarde les comptes publicitaires en direct, chiffres à l'écran",
+    "Audit de ton offre et de ta boutique avant la première mise en ligne — on ne lance pas sur une offre qui ne tient pas",
+    "Les grilles, scripts et structures de campagne utilisés sur mes propres marques",
+    "Accès direct pour les décisions urgentes : couper, monter, changer d'angle"
+   ],
+   "guarantee": "[CONFIRM]"
+  },
+  "gifts": [
+   {
+    "title": "La grille de sélection produit — trois filtres, un score, une décision",
+    "why": "Elle transforme la promesse du premier pilier en action le soir même. Celui qui l'ouvre arrive au live avec un produit à l'esprit et une vraie question, pas une question de curieux."
+   },
+   {
+    "title": "Le modèle de structure de compte publicitaire par paliers",
+    "why": "Il désamorce l'objection « je ne sais pas par où commencer en publicité » avant même le live, et rend le troisième pilier concret au lieu d'être théorique."
+   }
+  ],
+  "voice": {
+   "tone": "Direct, opérateur, chiffré. On parle en marge, en coût d'acquisition et en panier moyen, pas en motivation. Tutoiement systématique, phrases courtes.",
+   "do": [
+    "Chiffrer chaque affirmation : marge, coût d'acquisition, panier moyen",
+    "Parler d'abord depuis ses propres marques, ensuite depuis les élèves",
+    "Nommer ce qui ne marche pas chez le lecteur avant de proposer quoi que ce soit",
+    "Une idée par phrase, pas de paragraphe-fleuve",
+    "Tutoyer, toujours"
+   ],
+   "dont": [
+    "Promettre un revenu ou un délai qui n'a pas été mesuré",
+    "Le vocabulaire « liberté financière », « mindset », « lifestyle »",
+    "Les emojis en rafale et les majuscules d'insistance",
+    "Dire « formation » : on dit accompagnement",
+    "Vouvoyer, ou parler à la troisième personne"
+   ]
+  }
+ },
+ "house": {
+  "operator_name": "Rayan Bouzhar",
+  "operator_handle": "rayanbouzhar1",
+  "calendly": "[CONFIRM]",
+  "loom": "[CONFIRM]",
+  "case_studies": []
+ },
+ "brand": {
+  "accent": "#d6b04c",
+  "bg": "#0b0b0d",
+  "font": "Inter"
+ },
+ "mode": "funnel"
+}
